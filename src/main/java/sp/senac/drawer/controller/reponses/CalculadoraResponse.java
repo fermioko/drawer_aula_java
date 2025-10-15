@@ -5,6 +5,7 @@ public class CalculadoraResponse {
     private Double resultado;
 
     public CalculadoraResponse(Double resultado) {
+
         this.resultado = resultado;
     }
 
